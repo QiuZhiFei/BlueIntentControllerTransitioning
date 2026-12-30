@@ -21,12 +21,10 @@ Pod::Spec.new do |s|
 # TODO: Add long description of the pod here.
 #                        DESC
 
-  s.homepage         = 'https://github.com/qiuzhifei/BlueIntentControllerTransitioning'
+  s.homepage         = 'https://github.com/QiuZhiFei/BlueIntentControllerTransitioning'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'qiuzhifei' => 'qiuzhifei521@gmail.com' }
-  s.source           = { :git => 'https://github.com/qiuzhifei/BlueIntentControllerTransitioning.git', :tag => s.version.to_s }
-  # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
+  s.source           = { :git => 'https://github.com/QiuZhiFei/BlueIntentControllerTransitioning.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '9.0'
 
