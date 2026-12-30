@@ -2,7 +2,7 @@
 //  BaseViewController.swift
 //  BlueIntentControllerTransitioning_Example
 //
-//  Created by project contributors on 2021/6/15.
+//  Created by zhifei qiu on 2021/6/15.
 //  Copyright © 2021 CocoaPods. All rights reserved.
 //
 
